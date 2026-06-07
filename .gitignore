@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+cw/
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+logs/
+airflow/logs/
+
+# Airflow temporary/plugin folders
+airflow/plugins/
+
+# Data outputs
+data/bronze/
+data/silver/
+data/gold/
+warehouse/
+
+# Database / local warehouse
+*.duckdb
+*.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated data outputs
+data/source/
+data/bronze/
+data/silver/
+data/gold/
+warehouse/
+
+# Runtime logs
+logs/
+airflow/logs/
+
+# Local databases / outputs
+*.duckdb
+*.db
+*.parquet
+*.jsonl
